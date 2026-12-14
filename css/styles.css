@@ -150,7 +150,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 .badge b{color:#1E8E55;display:block}.badge small{color:var(--muted);font-size:12px}
 .note{font-size:11px;color:var(--muted);text-align:center;margin-top:12px}
 
-@media (prefers-color-scheme:dark) and (max-width:0px){
+@media (prefers-color-scheme:dark){
   body{background:#0b1418}.phone{background:#101c21}
   .card,.acc,.tl-i,.login-card,.drawer,.icon-btn,.chips button:not(.active){background:#17262c;color:#e4eef1}
   .appbar{background:rgba(16,28,33,.9)}.kpi{background:#1d3038}

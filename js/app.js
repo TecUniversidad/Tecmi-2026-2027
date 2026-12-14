@@ -22,7 +22,7 @@ const B=[
  ["Octavo","Certificado en Implementación Efectiva de Proyectos de Inteligencia Artificial","Mar – Abr 2027","🚀"],
  ["Noveno","Certificado en Modelos Generativos y Explicables en Inteligencia Artificial","May – Jun 2027","✨"],
  ["Décimo","Certificado en Transformación Organizacional con Inteligencia Artificial","Jul – Ago 2027","🏢"]];
-const CUR=5, pct=Math.round(CUR/B.length*100);
+const CUR=8, pct=Math.round(CUR/B.length*100);
 const st=i=>i<CUR?"done":i===CUR?"cur":"next";
 const stTxt={done:"Acreditado",cur:"En curso",next:"Próximo"};
 
